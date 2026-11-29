@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T06:50:04.852977Z",
+  "updated": "2026-11-29T06:12:15.616248Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -9,8 +9,8 @@
       "change": 7.6,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
-      "eps": 74.33,
-      "pe": 8.703753
+      "eps": 79.98,
+      "pe": 8.088897
     },
     {
       "ticker": "005930.KS",
@@ -67,7 +67,15 @@
       "wacc": 0.1
     }
   },
-  "micron": [],
+  "micron": [
+    {
+      "title": "DRAM Prices May Level Off in Late 2027 Before Dropping in 2028",
+      "link": "https://www.techpowerup.com/355289/dram-prices-may-level-off-in-late-2027-before-dropping-in-2028",
+      "src": "TechPowerUp",
+      "date": "2026-11-28T19:33:26",
+      "zh": ""
+    }
+  ],
   "hbm": [
     {
       "title": "(PR) Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs",
