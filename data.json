@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:04:08.572658Z",
+  "updated": "2026-11-30T06:52:44.250023Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -16,8 +16,8 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 179100.0,
-      "change": 4.55,
+      "price": 191700.0,
+      "change": 7.04,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1110000.0,
-      "change": 7.45,
+      "price": 1237000.0,
+      "change": 11.44,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 94.27,
-      "change": 15.65,
+      "price": 103.33,
+      "change": 9.61,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 6.48,
-      "pe": 14.547839
+      "eps": 5.61,
+      "pe": 18.40998
     }
   ],
   "dcf": {
@@ -76,13 +76,5 @@
       "zh": ""
     }
   ],
-  "hbm": [
-    {
-      "title": "(PR) Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs",
-      "link": "https://www.techpowerup.com/355250/kioxia-and-nvidia-collaborate-to-expand-effective-high-bandwidth-memory-capacity-with-ssds",
-      "src": "TechPowerUp",
-      "date": "2026-11-26T22:59:03",
-      "zh": ""
-    }
-  ]
+  "hbm": []
 }
