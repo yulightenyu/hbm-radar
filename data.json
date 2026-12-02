@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:22:20.345273Z",
+  "updated": "2026-12-02T01:32:50.424049Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -9,15 +9,15 @@
       "change": NaN,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
-      "eps": 79.98,
-      "pe": 8.632908
+      "eps": 74.33,
+      "pe": 9.842325
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 193000.0,
-      "change": 0.68,
+      "price": 199800.0,
+      "change": 3.42,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1276500.0,
-      "change": 3.19,
+      "price": 1318500.0,
+      "change": 4.64,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 103.27,
-      "change": 9.55,
+      "price": 100.36,
+      "change": -2.82,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
       "eps": 6.48,
-      "pe": 15.936728
+      "pe": 15.487655
     }
   ],
   "dcf": {
@@ -59,22 +59,14 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1144.5,
-    "price": 690.46,
-    "upside": 65.76,
+    "price": 731.58,
+    "upside": 56.44,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
       "wacc": 0.1
     }
   },
-  "micron": [
-    {
-      "title": "DRAM Prices May Level Off in Late 2027 Before Dropping in 2028",
-      "link": "https://www.techpowerup.com/355289/dram-prices-may-level-off-in-late-2027-before-dropping-in-2028",
-      "src": "TechPowerUp",
-      "date": "2026-11-28T19:33:26",
-      "zh": ""
-    }
-  ],
+  "micron": [],
   "hbm": []
 }
