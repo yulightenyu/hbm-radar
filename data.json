@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-04T07:36:13.135639Z",
+  "updated": "2026-12-04T20:27:57.712991Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 761.1,
-      "change": 5.78,
+      "price": 728.6,
+      "change": -4.27,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
-      "eps": 78.63,
-      "pe": 9.679512
+      "eps": 74.33,
+      "pe": 9.802179
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 188800.0,
-      "change": -6.07,
+      "price": NaN,
+      "change": NaN,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1253000.0,
-      "change": -6.28,
+      "price": NaN,
+      "change": NaN,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,8 +38,8 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 95.66,
-      "change": -5.17,
+      "price": NaN,
+      "change": NaN,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
       "eps": 5.45,
@@ -59,22 +59,14 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1144.5,
-    "price": 761.1,
-    "upside": 50.38,
+    "price": 728.56,
+    "upside": 57.09,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
       "wacc": 0.1
     }
   },
-  "micron": [
-    {
-      "title": "(PR) Micron Unveils Industry's First 1-Gamma 64 GB DDR5 CSODIMM and CUDIMM Modules",
-      "link": "https://www.techpowerup.com/355411/micron-unveils-industrys-first-1-gamma-64-gb-ddr5-csodimm-and-cudimm-modules",
-      "src": "TechPowerUp",
-      "date": "2026-12-02T15:12:14",
-      "zh": ""
-    }
-  ],
+  "micron": [],
   "hbm": []
 }
