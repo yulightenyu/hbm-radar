@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-08T01:30:10.776288Z",
+  "updated": "2026-12-08T17:50:08.535354Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": NaN,
-      "change": NaN,
+      "price": 668.07,
+      "change": -1.48,
       "revenue": null,
       "gross_margin": null,
       "eps": 74.33,
-      "pe": 9.123099
+      "pe": 8.987488
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 182300.0,
-      "change": -1.73,
+      "price": 185500.0,
+      "change": -1.75,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1205000.0,
-      "change": -2.35,
+      "price": 1234000.0,
+      "change": -1.52,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 90.2,
-      "change": -5.71,
+      "price": NaN,
+      "change": NaN,
       "revenue": null,
       "gross_margin": null,
       "eps": 5.61,
-      "pe": 16.07843
+      "pe": 16.9287
     }
   ],
   "dcf": {
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1144.5,
-    "price": 678.12,
-    "upside": 68.78,
+    "price": 668.43,
+    "upside": 71.22,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
