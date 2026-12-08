@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-07T06:52:47.471044Z",
+  "updated": "2026-12-08T01:30:10.776288Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 727.08,
-      "change": -4.47,
-      "revenue": 133188000000.0,
-      "gross_margin": 80.7,
+      "price": NaN,
+      "change": NaN,
+      "revenue": null,
+      "gross_margin": null,
       "eps": 74.33,
-      "pe": 9.781784
+      "pe": 9.123099
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 185500.0,
-      "change": -1.75,
-      "revenue": 333605938000000.0,
-      "gross_margin": 39.4,
+      "price": 182300.0,
+      "change": -1.73,
+      "revenue": null,
+      "gross_margin": null,
       "eps": null,
       "pe": null
     },
@@ -27,10 +27,10 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1234000.0,
-      "change": -1.52,
-      "revenue": 97146675000000.0,
-      "gross_margin": 60.4,
+      "price": 1205000.0,
+      "change": -2.35,
+      "revenue": null,
+      "gross_margin": null,
       "eps": null,
       "pe": null
     },
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 90.29,
-      "change": -5.61,
-      "revenue": 4741007597.96,
-      "gross_margin": 34.1,
+      "price": 90.2,
+      "change": -5.71,
+      "revenue": null,
+      "gross_margin": null,
       "eps": 5.61,
-      "pe": 16.094475
+      "pe": 16.07843
     }
   ],
   "dcf": {
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1144.5,
-    "price": 727.08,
-    "upside": 57.41,
+    "price": 678.12,
+    "upside": 68.78,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
@@ -68,5 +68,20 @@
     }
   },
   "micron": [],
-  "hbm": []
+  "hbm": [
+    {
+      "title": "CXMT Starts HBM3E Mass Production with 40% Yields",
+      "link": "https://www.techpowerup.com/355556/cxmt-starts-hbm3e-mass-production-with-40-yields",
+      "src": "TechPowerUp",
+      "date": "2026-12-07T18:36:37",
+      "zh": ""
+    },
+    {
+      "title": "Samsung Pushes for Another 20% DRAM Price Hike in Q4",
+      "link": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4",
+      "src": "TechPowerUp",
+      "date": "2026-12-07T14:44:18",
+      "zh": ""
+    }
+  ]
 }
