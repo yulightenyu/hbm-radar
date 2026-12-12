@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:23:05.908659Z",
+  "updated": "2026-12-12T21:45:57.500394Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -9,8 +9,8 @@
       "change": 6.62,
       "revenue": null,
       "gross_margin": null,
-      "eps": 79.25,
-      "pe": 9.548896
+      "eps": 74.33,
+      "pe": 10.180949
     },
     {
       "ticker": "005930.KS",
