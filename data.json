@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:12:32.758645Z",
+  "updated": "2026-12-14T07:27:08.784421Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -16,8 +16,8 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 175900.0,
-      "change": -5.89,
+      "price": 175500.0,
+      "change": -0.23,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1165000.0,
-      "change": -8.12,
+      "price": 1191000.0,
+      "change": 2.23,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 90.92,
-      "change": -3.89,
+      "price": 89.95,
+      "change": -1.07,
       "revenue": null,
       "gross_margin": null,
-      "eps": 5.9,
-      "pe": 15.410169
+      "eps": 5.61,
+      "pe": 16.033867
     }
   ],
   "dcf": {
@@ -76,13 +76,5 @@
       "zh": ""
     }
   ],
-  "hbm": [
-    {
-      "title": "SK hynix Explores HBM With Built-In Compute to Take Load Off GPUs",
-      "link": "https://www.techpowerup.com/355707/sk-hynix-explores-hbm-with-built-in-compute-to-take-load-off-gpus",
-      "src": "TechPowerUp",
-      "date": "2026-12-11T00:44:09",
-      "zh": ""
-    }
-  ]
+  "hbm": []
 }
