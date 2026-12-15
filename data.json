@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-14T07:27:08.784421Z",
+  "updated": "2026-12-15T09:41:29.238169Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 756.75,
-      "change": 6.62,
+      "price": 739.65,
+      "change": -2.26,
       "revenue": null,
       "gross_margin": null,
       "eps": 74.33,
-      "pe": 10.180949
+      "pe": 9.950894
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 175500.0,
-      "change": -0.23,
+      "price": 171700.0,
+      "change": -2.17,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1191000.0,
-      "change": 2.23,
+      "price": 1155000.0,
+      "change": -3.02,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 89.95,
-      "change": -1.07,
+      "price": 90.24,
+      "change": 0.32,
       "revenue": null,
       "gross_margin": null,
-      "eps": 5.61,
-      "pe": 16.033867
+      "eps": 5.9,
+      "pe": 15.294914
     }
   ],
   "dcf": {
@@ -59,22 +59,22 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1144.5,
-    "price": 756.75,
-    "upside": 51.24,
+    "price": 739.65,
+    "upside": 54.74,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
       "wacc": 0.1
     }
   },
-  "micron": [
+  "micron": [],
+  "hbm": [
     {
-      "title": "NAND Flash Giants Reconsider Capacity Expansion as Prices Continue to Fall",
-      "link": "https://www.techpowerup.com/355720/nand-flash-giants-reconsider-capacity-expansion-as-prices-continue-to-fall",
+      "title": "Samsung to Start HBM4E Mass Production in March 2027, Months Ahead of Schedule",
+      "link": "https://www.techpowerup.com/355790/samsung-to-start-hbm4e-mass-production-in-march-2027-months-ahead-of-schedule",
       "src": "TechPowerUp",
-      "date": "2026-12-11T10:50:36",
+      "date": "2026-12-14T13:15:20",
       "zh": ""
     }
-  ],
-  "hbm": []
+  ]
 }
