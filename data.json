@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-15T09:41:29.238169Z",
+  "updated": "2026-12-16T05:40:28.349780Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 739.65,
-      "change": -2.26,
+      "price": NaN,
+      "change": NaN,
       "revenue": null,
       "gross_margin": null,
       "eps": 74.33,
-      "pe": 9.950894
+      "pe": 9.999462
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 171700.0,
-      "change": -2.17,
+      "price": 174800.0,
+      "change": 1.81,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1155000.0,
-      "change": -3.02,
+      "price": 1197000.0,
+      "change": 3.64,
       "revenue": null,
       "gross_margin": null,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 90.24,
-      "change": 0.32,
+      "price": 91.9,
+      "change": 1.84,
       "revenue": null,
       "gross_margin": null,
       "eps": 5.9,
-      "pe": 15.294914
+      "pe": 15.576271
     }
   ],
   "dcf": {
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1144.5,
-    "price": 739.65,
-    "upside": 54.74,
+    "price": 743.26,
+    "upside": 53.98,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
@@ -68,13 +68,5 @@
     }
   },
   "micron": [],
-  "hbm": [
-    {
-      "title": "Samsung to Start HBM4E Mass Production in March 2027, Months Ahead of Schedule",
-      "link": "https://www.techpowerup.com/355790/samsung-to-start-hbm4e-mass-production-in-march-2027-months-ahead-of-schedule",
-      "src": "TechPowerUp",
-      "date": "2026-12-14T13:15:20",
-      "zh": ""
-    }
-  ]
+  "hbm": []
 }
