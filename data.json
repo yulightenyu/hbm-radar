@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-18T12:10:35.411495Z",
+  "updated": "2026-12-18T21:41:07.369993Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 859.81,
-      "change": 7.24,
+      "price": 806.37,
+      "change": -6.22,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
       "eps": 110.86,
-      "pe": 7.755818
+      "pe": 7.2737684
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 178100.0,
-      "change": -0.5,
+      "price": NaN,
+      "change": NaN,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1225000.0,
-      "change": 0.08,
+      "price": NaN,
+      "change": NaN,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,8 +38,8 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 89.55,
-      "change": -2.28,
+      "price": NaN,
+      "change": NaN,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
       "eps": 5.61,
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1144.5,
-    "price": 859.81,
-    "upside": 33.11,
+    "price": 806.37,
+    "upside": 41.93,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
@@ -68,6 +68,13 @@
     }
   },
   "micron": [
+    {
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-18T14:03:12",
+      "zh": ""
+    },
     {
       "title": "(PR) Micron Reports Record Results for the First Quarter of Fiscal 2027",
       "link": "https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027",
