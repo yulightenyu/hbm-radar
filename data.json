@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:21:05.882488Z",
+  "updated": "2026-12-19T11:38:19.829095Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -58,9 +58,9 @@
     ],
     "tv_b": 1529.0,
     "ev_b": 1260.68,
-    "fair_value": 1144.5,
+    "fair_value": 1169.53,
     "price": 806.37,
-    "upside": 41.93,
+    "upside": 45.04,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
