@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:41:07.369993Z",
+  "updated": "2026-12-19T04:21:05.882488Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -9,15 +9,15 @@
       "change": -6.22,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
-      "eps": 110.86,
-      "pe": 7.2737684
+      "eps": 103.97,
+      "pe": 7.755795
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": NaN,
-      "change": NaN,
+      "price": 178100.0,
+      "change": -0.5,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": NaN,
-      "change": NaN,
+      "price": 1225000.0,
+      "change": 0.08,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": NaN,
-      "change": NaN,
+      "price": 89.55,
+      "change": -2.28,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.61,
-      "pe": 15.962567
+      "eps": 5.9,
+      "pe": 15.177966
     }
   ],
   "dcf": {
