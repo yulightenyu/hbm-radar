@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:58:17.773207Z",
+  "updated": "2026-12-20T04:01:34.211004Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -69,26 +69,26 @@
   },
   "micron": [
     {
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-18T14:03:12",
+      "zh": ""
+    },
+    {
       "title": "(PR) Micron Reports Record Results for the First Quarter of Fiscal 2027",
       "link": "https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027",
       "src": "TechPowerUp",
       "date": "2026-12-17T21:40:27",
       "zh": ""
-    },
-    {
-      "title": "(PR) Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
-      "link": "https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory",
-      "src": "TechPowerUp",
-      "date": "2026-12-17T18:10:54",
-      "zh": ""
     }
   ],
   "hbm": [
     {
-      "title": "(PR) Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
-      "link": "https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory",
-      "src": "TechPowerUp",
-      "date": "2026-12-17T18:10:54",
+      "title": "University of Tokyo researchers put HBM on edge",
+      "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-16T14:57:00",
       "zh": ""
     }
   ]
