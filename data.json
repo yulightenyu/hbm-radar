@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:13:44.069541Z",
+  "updated": "2026-12-21T04:34:46.461284Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -16,8 +16,8 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 178100.0,
-      "change": -0.5,
+      "price": 181700.0,
+      "change": 2.02,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1225000.0,
-      "change": 0.08,
+      "price": 1239000.0,
+      "change": 1.14,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 89.55,
-      "change": -2.28,
+      "price": 91.1,
+      "change": 1.73,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.61,
-      "pe": 15.962567
+      "eps": 5.9,
+      "pe": 15.440678
     }
   ],
   "dcf": {
@@ -73,13 +73,6 @@
       "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
       "src": "www.blocksandfiles.com -",
       "date": "2026-12-18T14:03:12",
-      "zh": ""
-    },
-    {
-      "title": "(PR) Micron Reports Record Results for the First Quarter of Fiscal 2027",
-      "link": "https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027",
-      "src": "TechPowerUp",
-      "date": "2026-12-17T21:40:27",
       "zh": ""
     }
   ],
