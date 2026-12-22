@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-21T14:31:44.251539Z",
+  "updated": "2026-12-22T00:10:14.240632Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 797.03,
-      "change": -1.16,
+      "price": 800.0,
+      "change": -0.79,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
       "eps": 103.97,
-      "pe": 7.6574974
+      "pe": 7.694527
     },
     {
       "ticker": "005930.KS",
@@ -42,8 +42,8 @@
       "change": 0.56,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.61,
-      "pe": 16.051693
+      "eps": 5.9,
+      "pe": 15.2627125
     }
   ],
   "dcf": {
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1177.06,
-    "price": 796.35,
-    "upside": 47.81,
+    "price": 800.0,
+    "upside": 47.13,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
@@ -77,6 +77,20 @@
     }
   ],
   "hbm": [
+    {
+      "title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
+      "link": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices",
+      "src": "TechPowerUp",
+      "date": "2026-12-21T18:13:05",
+      "zh": ""
+    },
+    {
+      "title": "Samsung Targets 160,000 Wafers per Month for HBM4E Production by 2027",
+      "link": "https://www.techpowerup.com/356000/samsung-targets-160-000-wafers-per-month-for-hbm4e-production-by-2027",
+      "src": "TechPowerUp",
+      "date": "2026-12-21T15:49:35",
+      "zh": ""
+    },
     {
       "title": "University of Tokyo researchers put HBM on edge",
       "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
