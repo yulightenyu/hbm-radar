@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-22T13:39:40.655785Z",
+  "updated": "2026-12-22T22:49:20.883187Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 800.0,
-      "change": -0.79,
+      "price": 773.91,
+      "change": -3.26,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
       "eps": 110.86,
-      "pe": 7.2163086
+      "pe": 6.981012
     },
     {
       "ticker": "005930.KS",
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1177.06,
-    "price": 800.0,
-    "upside": 47.13,
+    "price": 773.91,
+    "upside": 52.09,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
@@ -82,13 +82,6 @@
       "link": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices",
       "src": "TechPowerUp",
       "date": "2026-12-21T18:13:05",
-      "zh": ""
-    },
-    {
-      "title": "Samsung Targets 160,000 Wafers per Month for HBM4E Production by 2027",
-      "link": "https://www.techpowerup.com/356000/samsung-targets-160-000-wafers-per-month-for-hbm4e-production-by-2027",
-      "src": "TechPowerUp",
-      "date": "2026-12-21T15:49:35",
       "zh": ""
     },
     {
