@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23T13:17:26.046295Z",
+  "updated": "2026-12-23T22:39:53.047808Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": NaN,
-      "change": NaN,
+      "price": 771.03,
+      "change": -3.62,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
       "eps": 107.25,
-      "pe": 7.2159905
+      "pe": 7.189091
     },
     {
       "ticker": "005930.KS",
@@ -42,8 +42,8 @@
       "change": -4.72,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.9,
-      "pe": 13.730509
+      "eps": 5.61,
+      "pe": 14.440286
     }
   ],
   "dcf": {
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1177.06,
-    "price": 773.91,
-    "upside": 52.09,
+    "price": 771.03,
+    "upside": 52.66,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
