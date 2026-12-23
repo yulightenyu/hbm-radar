@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22T22:49:20.883187Z",
+  "updated": "2026-12-23T05:12:10.403536Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 773.91,
-      "change": -3.26,
+      "price": NaN,
+      "change": NaN,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
       "eps": 110.86,
@@ -16,8 +16,8 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 178900.0,
-      "change": -3.61,
+      "price": 180900.0,
+      "change": 1.12,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1182000.0,
-      "change": -5.21,
+      "price": 1183000.0,
+      "change": 0.08,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 85.02,
-      "change": -5.59,
+      "price": 83.7,
+      "change": -1.55,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
       "eps": 5.9,
-      "pe": 14.410169
+      "pe": 14.1864395
     }
   ],
   "dcf": {
@@ -77,13 +77,6 @@
     }
   ],
   "hbm": [
-    {
-      "title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
-      "link": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices",
-      "src": "TechPowerUp",
-      "date": "2026-12-21T18:13:05",
-      "zh": ""
-    },
     {
       "title": "University of Tokyo researchers put HBM on edge",
       "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
