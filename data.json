@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:18:20.635432Z",
+  "updated": "2026-12-24T13:27:16.072898Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -9,15 +9,15 @@
       "change": -0.37,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
-      "eps": 107.25,
-      "pe": 7.189091
+      "eps": 110.86,
+      "pe": 6.9549885
     },
     {
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 183500.0,
-      "change": 1.49,
+      "price": 183700.0,
+      "change": 1.6,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1176000.0,
-      "change": -0.08,
+      "price": 1178000.0,
+      "change": 0.08,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -42,8 +42,8 @@
       "change": 0.28,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.61,
-      "pe": 14.481282
+      "eps": 5.9,
+      "pe": 13.769491
     }
   ],
   "dcf": {
@@ -67,6 +67,22 @@
       "wacc": 0.1
     }
   },
-  "micron": [],
-  "hbm": []
+  "micron": [
+    {
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-18T14:03:12",
+      "zh": ""
+    }
+  ],
+  "hbm": [
+    {
+      "title": "University of Tokyo researchers put HBM on edge",
+      "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-16T14:57:00",
+      "zh": ""
+    }
+  ]
 }
