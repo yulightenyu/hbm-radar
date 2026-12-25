@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:34:46.165333Z",
+  "updated": "2026-12-25T05:00:46.430671Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 81.24,
-      "change": 0.28,
+      "price": 78.8,
+      "change": -3.0,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.9,
-      "pe": 13.769491
+      "eps": 5.62,
+      "pe": 14.021353
     }
   ],
   "dcf": {
