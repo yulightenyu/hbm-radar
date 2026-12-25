@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:16:09.405353Z",
+  "updated": "2026-12-25T22:33:53.727571Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -42,8 +42,8 @@
       "change": -4.23,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.62,
-      "pe": 13.843417
+      "eps": 5.61,
+      "pe": 13.868093
     }
   ],
   "dcf": {
@@ -67,6 +67,22 @@
       "wacc": 0.1
     }
   },
-  "micron": [],
-  "hbm": []
+  "micron": [
+    {
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-18T14:03:12",
+      "zh": ""
+    }
+  ],
+  "hbm": [
+    {
+      "title": "University of Tokyo researchers put HBM on edge",
+      "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-16T14:57:00",
+      "zh": ""
+    }
+  ]
 }
