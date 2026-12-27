@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:49:21.111976Z",
+  "updated": "2026-12-27T21:57:11.516111Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -42,8 +42,8 @@
       "change": -4.23,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
-      "eps": 5.61,
-      "pe": 13.868093
+      "eps": 5.62,
+      "pe": 13.843417
     }
   ],
   "dcf": {
@@ -77,6 +77,13 @@
     }
   ],
   "hbm": [
+    {
+      "title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "link": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
+      "src": "TechPowerUp",
+      "date": "2026-12-27T21:31:01",
+      "zh": ""
+    },
     {
       "title": "University of Tokyo researchers put HBM on edge",
       "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
