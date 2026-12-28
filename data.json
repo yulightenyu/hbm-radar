@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:57:11.516111Z",
+  "updated": "2026-12-28T05:15:14.953276Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -16,8 +16,8 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 183700.0,
-      "change": 1.6,
+      "price": 180700.0,
+      "change": -1.63,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1178000.0,
-      "change": 0.08,
+      "price": 1137000.0,
+      "change": -3.48,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 77.8,
-      "change": -4.23,
+      "price": 78.49,
+      "change": 0.89,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
       "eps": 5.62,
-      "pe": 13.843417
+      "pe": 13.966192
     }
   ],
   "dcf": {
@@ -67,28 +67,13 @@
       "wacc": 0.1
     }
   },
-  "micron": [
-    {
-      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
-      "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
-      "src": "www.blocksandfiles.com -",
-      "date": "2026-12-18T14:03:12",
-      "zh": ""
-    }
-  ],
+  "micron": [],
   "hbm": [
     {
       "title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
       "link": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
       "src": "TechPowerUp",
       "date": "2026-12-27T21:31:01",
-      "zh": ""
-    },
-    {
-      "title": "University of Tokyo researchers put HBM on edge",
-      "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
-      "src": "www.blocksandfiles.com -",
-      "date": "2026-12-16T14:57:00",
       "zh": ""
     }
   ]
