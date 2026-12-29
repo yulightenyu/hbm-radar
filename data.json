@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-29T14:41:53.228825Z",
+  "updated": "2026-12-29T23:12:45.734212Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 741.82,
-      "change": -0.59,
+      "price": 712.35,
+      "change": -4.54,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
       "eps": 110.86,
-      "pe": 6.6899695
+      "pe": 6.4256716
     },
     {
       "ticker": "005930.KS",
@@ -59,8 +59,8 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1177.06,
-    "price": 741.88,
-    "upside": 58.66,
+    "price": 712.35,
+    "upside": 65.24,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
@@ -82,13 +82,6 @@
       "link": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor",
       "src": "TechPowerUp",
       "date": "2026-12-28T12:09:50",
-      "zh": ""
-    },
-    {
-      "title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
-      "link": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
-      "src": "TechPowerUp",
-      "date": "2026-12-27T21:31:01",
       "zh": ""
     },
     {
