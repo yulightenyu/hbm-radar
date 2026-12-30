@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-30T13:49:22.482946Z",
+  "updated": "2026-12-30T23:22:48.806005Z",
   "stocks": [
     {
       "ticker": "MU",
       "name": "美光 Micron",
       "currency": "USD",
-      "price": 712.35,
-      "change": -4.54,
+      "price": 698.22,
+      "change": -1.98,
       "revenue": 133188000000.0,
       "gross_margin": 80.7,
       "eps": 110.86,
-      "pe": 6.4256716
+      "pe": 6.2982135
     },
     {
       "ticker": "005930.KS",
@@ -59,36 +59,21 @@
     "tv_b": 1529.0,
     "ev_b": 1260.68,
     "fair_value": 1177.06,
-    "price": 712.35,
-    "upside": 65.24,
+    "price": 698.22,
+    "upside": 68.58,
     "assumptions": {
       "growth_5y": 0.12,
       "terminal_growth": 0.03,
       "wacc": 0.1
     }
   },
-  "micron": [
-    {
-      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
-      "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
-      "src": "www.blocksandfiles.com -",
-      "date": "2026-12-18T14:03:12",
-      "zh": ""
-    }
-  ],
+  "micron": [],
   "hbm": [
     {
       "title": "(PR) DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
       "link": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
       "src": "TechPowerUp",
       "date": "2026-12-30T08:20:11",
-      "zh": ""
-    },
-    {
-      "title": "University of Tokyo researchers put HBM on edge",
-      "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
-      "src": "www.blocksandfiles.com -",
-      "date": "2026-12-16T14:57:00",
       "zh": ""
     }
   ]
