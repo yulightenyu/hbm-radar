@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:27:38.216961Z",
+  "updated": "2026-12-30T13:49:22.482946Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -16,8 +16,8 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "currency": "KRW",
-      "price": 175900.0,
-      "change": -2.87,
+      "price": 176100.0,
+      "change": -2.76,
       "revenue": 333605938000000.0,
       "gross_margin": 39.4,
       "eps": null,
@@ -27,8 +27,8 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "currency": "KRW",
-      "price": 1115000.0,
-      "change": -3.63,
+      "price": 1124000.0,
+      "change": -2.85,
       "revenue": 97146675000000.0,
       "gross_margin": 60.4,
       "eps": null,
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 76.44,
-      "change": -2.64,
+      "price": 77.49,
+      "change": -1.3,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
       "eps": 5.61,
-      "pe": 13.625669
+      "pe": 13.812834
     }
   ],
   "dcf": {
@@ -78,10 +78,10 @@
   ],
   "hbm": [
     {
-      "title": "SK hynix Explores 3D DRAM Stacked Directly on Compute Dies as HBM Successor",
-      "link": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor",
+      "title": "(PR) DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
+      "link": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
       "src": "TechPowerUp",
-      "date": "2026-12-28T12:09:50",
+      "date": "2026-12-30T08:20:11",
       "zh": ""
     },
     {
