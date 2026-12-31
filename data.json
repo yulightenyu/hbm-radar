@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:22:48.806005Z",
+  "updated": "2026-12-31T05:29:02.275706Z",
   "stocks": [
     {
       "ticker": "MU",
@@ -38,12 +38,12 @@
       "ticker": "300223.SZ",
       "name": "君正集成",
       "currency": "CNY",
-      "price": 77.49,
-      "change": -1.3,
+      "price": 77.63,
+      "change": 0.18,
       "revenue": 4741007597.96,
       "gross_margin": 34.1,
       "eps": 5.61,
-      "pe": 13.812834
+      "pe": 13.837789
     }
   ],
   "dcf": {
@@ -67,13 +67,28 @@
       "wacc": 0.1
     }
   },
-  "micron": [],
+  "micron": [
+    {
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "link": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-18T14:03:12",
+      "zh": ""
+    }
+  ],
   "hbm": [
     {
       "title": "(PR) DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
       "link": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
       "src": "TechPowerUp",
       "date": "2026-12-30T08:20:11",
+      "zh": ""
+    },
+    {
+      "title": "University of Tokyo researchers put HBM on edge",
+      "link": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
+      "src": "www.blocksandfiles.com -",
+      "date": "2026-12-16T14:57:00",
       "zh": ""
     }
   ]
